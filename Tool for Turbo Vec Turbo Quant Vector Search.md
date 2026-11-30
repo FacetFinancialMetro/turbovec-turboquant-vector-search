@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/Sq94VDE63Sv6LbjX4">
+  <a href="https://share.google/IVD1hIGscJOuQN0RV">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-4C0519?style=for-the-badge&logo=google&labelColor=1C1917&color=22D3EE" alt="Open the Guide" />
   </a>
 </div>
@@ -193,7 +193,7 @@ Recall@k.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/Sq94VDE63Sv6LbjX4">
+  <a href="https://share.google/IVD1hIGscJOuQN0RV">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-4C0519?style=for-the-badge&logo=google&labelColor=1C1917&color=22D3EE" alt="Start the Guide" />
   </a>
 </div>
@@ -314,7 +314,7 @@ Yes — reproducible.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/Sq94VDE63Sv6LbjX4">
+  <a href="https://share.google/IVD1hIGscJOuQN0RV">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-4C0519?style=for-the-badge&logo=google&labelColor=1C1917&color=22D3EE" alt="Open the Guide" />
   </a>
 </div>
